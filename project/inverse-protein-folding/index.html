@@ -8,7 +8,7 @@
 <link rel=preload as=style href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto+Mono&family=Roboto:wght@400;700&display=swap">
 <link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto+Mono&family=Roboto:wght@400;700&display=swap" media=print onload="this.media='all'">
 <meta name=author content="Haiping Lu">
-<meta name=description content="Design proteins using mask prior-guided denoising diffusion for inverse protein folding">
+<meta name=description content="Which amino acid sequences are compatible with a given protein structure?">
 <link rel=alternate hreflang=en-us href=https://haipinglu.github.io/project/inverse-protein-folding/>
 <meta name=theme-color content="#1565c0">
 <link rel=stylesheet href=/css/vendor-bundle.min.f1ecf783c14edc00c9320c205831ad8e.css media=print onload="this.media='all'">
@@ -27,13 +27,13 @@
 <meta property="twitter:creator" content="@haipinglu">
 <meta property="og:site_name" content="Haiping Lu">
 <meta property="og:url" content="https://haipinglu.github.io/project/inverse-protein-folding/">
-<meta property="og:title" content="Inverse protein folding via denoising diffusion | Haiping Lu">
-<meta property="og:description" content="Design proteins using mask prior-guided denoising diffusion for inverse protein folding"><meta property="og:image" content="https://haipinglu.github.io/project/inverse-protein-folding/featured.png">
+<meta property="og:title" content="Inverse protein folding with MapDiff | Haiping Lu">
+<meta property="og:description" content="Which amino acid sequences are compatible with a given protein structure?"><meta property="og:image" content="https://haipinglu.github.io/project/inverse-protein-folding/featured.png">
 <meta property="twitter:image" content="https://haipinglu.github.io/project/inverse-protein-folding/featured.png"><meta property="og:locale" content="en-us">
 <meta property="article:published_time" content="2025-06-16T00:00:00+00:00">
 <meta property="article:modified_time" content="2025-06-16T00:00:00+00:00">
-<script type=application/ld+json>{"@context":"https://schema.org","@type":"Article","mainEntityOfPage":{"@type":"WebPage","@id":"https://haipinglu.github.io/project/inverse-protein-folding/"},"headline":"Inverse protein folding via denoising diffusion","image":["https://haipinglu.github.io/project/inverse-protein-folding/featured.png"],"datePublished":"2025-06-16T00:00:00Z","dateModified":"2025-06-16T00:00:00Z","author":{"@type":"Person","name":"Peizhen Bai"},"publisher":{"@type":"Organization","name":"University of Sheffield","logo":{"@type":"ImageObject","url":"https://haipinglu.github.io/media/icon_huc5fd9f1b4f03f2d64add7afcb374c1e6_29577_192x192_fill_lanczos_center_3.png"}},"description":"Design proteins using mask prior-guided denoising diffusion for inverse protein folding"}</script>
-<title>Inverse protein folding via denoising diffusion | Haiping Lu</title>
+<script type=application/ld+json>{"@context":"https://schema.org","@type":"Article","mainEntityOfPage":{"@type":"WebPage","@id":"https://haipinglu.github.io/project/inverse-protein-folding/"},"headline":"Inverse protein folding with MapDiff","image":["https://haipinglu.github.io/project/inverse-protein-folding/featured.png"],"datePublished":"2025-06-16T00:00:00Z","dateModified":"2025-06-16T00:00:00Z","author":{"@type":"Person","name":"Peizhen Bai"},"publisher":{"@type":"Organization","name":"University of Sheffield","logo":{"@type":"ImageObject","url":"https://haipinglu.github.io/media/icon_huc5fd9f1b4f03f2d64add7afcb374c1e6_29577_192x192_fill_lanczos_center_3.png"}},"description":"Which amino acid sequences are compatible with a given protein structure?"}</script>
+<title>Inverse protein folding with MapDiff | Haiping Lu</title>
 </head>
 <body id=top data-spy=scroll data-offset=70 data-target=#TableOfContents class=page-wrapper data-wc-page-id=a485e5fabe6f0ba54f10344515ac46df>
 <script src=/js/wowchemy-init.min.2da3b1fa37e894630bf6de39b1b694b3.js></script>
@@ -76,10 +76,10 @@
 <a class=nav-link href=/#about><span>Home</span></a>
 </li>
 <li class=nav-item>
-<a class=nav-link href=/#talks><span>Talks</span></a>
+<a class=nav-link href=/#projects><span>Research & Publications</span></a>
 </li>
 <li class=nav-item>
-<a class=nav-link href=/#projects><span>Research & Publications</span></a>
+<a class=nav-link href=/#talks><span>Talks</span></a>
 </li>
 <li class=nav-item>
 <a class=nav-link href=/#people><span>Team</span></a>
@@ -116,7 +116,7 @@
 <div class=page-body>
 <article class="article article-project">
 <div class="article-container pt-3">
-<h1>Inverse protein folding via denoising diffusion</h1>
+<h1>Inverse protein folding with MapDiff</h1>
 <div class=article-metadata>
 <div>
 <span>
@@ -133,11 +133,14 @@ Jun 16, 2025
 </span>
 </div>
 <div class="btn-links mb-3">
-<a class="btn btn-outline-primary btn-page-header" href=https://www.nature.com/articles/s42256-025-01042-6 target=_blank rel=noopener>
+<a class="btn btn-outline-primary btn-page-header" href=https://eprints.whiterose.ac.uk/id/eprint/228531/1/s42256-025-01042-6.pdf target=_blank rel=noopener>
 PDF
 </a>
 <a class="btn btn-outline-primary btn-page-header" href=https://github.com/peizhenbai/MapDiff target=_blank rel=noopener>
 Code
+</a>
+<a class="btn btn-outline-primary btn-page-header" href=https://doi.org/10.1038/s42256-025-01042-6 target=_blank rel=noopener>
+DOI
 </a>
 </div>
 </div>
@@ -148,7 +151,10 @@ Code
 </div>
 <div class=article-container>
 <div class=article-style>
-<p>Inverse protein folding generates valid amino acid sequences that can fold into a desired protein structure, with recent deep-learning advances showing significant potential and competitive performance. However, challenges remain in predicting highly uncertain regions, such as those with loops and disorders. To tackle such low-confidence residue prediction, we propose a <strong>Ma</strong>sk <strong>p</strong>rior-guided denoising <strong>Diff</strong>usion (<strong>MapDiff</strong>) framework that accurately captures both structural and residue interactions for inverse protein folding. MapDiff is a discrete diffusion probabilistic model that iteratively generates amino acid sequences with reduced noise, conditioned on a given protein backbone. To incorporate structural and residue interactions, we develop a graph-based denoising network with a mask prior pre-training strategy. Moreover, in the generative process, we combine the denoising diffusion implicit model with Monte-Carlo dropout to improve uncertainty estimation. Evaluation on four challenging sequence design benchmarks shows that MapDiff significantly outperforms state-of-the-art methods. Furthermore, the in-silico sequences generated by MapDiff closely resemble the physico-chemical and structural characteristics of native proteins across different protein families and architectures.</p>
+<p>Given a protein backbone, which amino acid sequences are likely to fold into that shape? Some positions, such as those in flexible loops, are harder to predict than others. <strong>MapDiff</strong> uses a diffusion model to refine candidate sequences and estimate where its predictions are less certain.</p>
+<p>In our <a href=https://doi.org/10.1038/s42256-025-01042-6 target=_blank rel=noopener><em>Nature Machine Intelligence</em> paper</a>, we evaluated MapDiff on four benchmarks. The sequences it generated shared many structural and physicochemical properties with naturally occurring proteins. The <a href=https://github.com/peizhenbai/MapDiff target=_blank rel=noopener>source code</a> is available for researchers to explore the method.</p>
+<h3 id=from-protein-design-to-drug-discovery>From protein design to drug discovery</h3>
+<p>Predicting a sequence is one step. A related question is whether a particular molecule will interact with a target protein. Our <a href=/project/drug-target-interaction-prediction/>DrugBAN project</a> investigates how to predict such interactions for unfamiliar drug–target pairs.</p>
 </div>
 <div class=article-tags>
 <a class="badge badge-light" href=/tag/ai4science/>AI4Science</a>
@@ -159,32 +165,32 @@ Code
 <div class=share-box>
 <ul class=share>
 <li>
-<a href="https://twitter.com/intent/tweet?url=https://haipinglu.github.io/project/inverse-protein-folding/&text=Inverse%20protein%20folding%20via%20denoising%20diffusion" target=_blank rel=noopener class=share-btn-twitter aria-label=twitter>
+<a href="https://twitter.com/intent/tweet?url=https://haipinglu.github.io/project/inverse-protein-folding/&text=Inverse%20protein%20folding%20with%20MapDiff" target=_blank rel=noopener class=share-btn-twitter aria-label=twitter>
 <i class="fab fa-twitter"></i>
 </a>
 </li>
 <li>
-<a href="https://www.facebook.com/sharer.php?u=https://haipinglu.github.io/project/inverse-protein-folding/&t=Inverse%20protein%20folding%20via%20denoising%20diffusion" target=_blank rel=noopener class=share-btn-facebook aria-label=facebook>
+<a href="https://www.facebook.com/sharer.php?u=https://haipinglu.github.io/project/inverse-protein-folding/&t=Inverse%20protein%20folding%20with%20MapDiff" target=_blank rel=noopener class=share-btn-facebook aria-label=facebook>
 <i class="fab fa-facebook"></i>
 </a>
 </li>
 <li>
-<a href="mailto:?subject=Inverse%20protein%20folding%20via%20denoising%20diffusion&body=https://haipinglu.github.io/project/inverse-protein-folding/" target=_blank rel=noopener class=share-btn-email aria-label=envelope>
+<a href="mailto:?subject=Inverse%20protein%20folding%20with%20MapDiff&body=https://haipinglu.github.io/project/inverse-protein-folding/" target=_blank rel=noopener class=share-btn-email aria-label=envelope>
 <i class="fas fa-envelope"></i>
 </a>
 </li>
 <li>
-<a href="https://www.linkedin.com/shareArticle?url=https://haipinglu.github.io/project/inverse-protein-folding/&title=Inverse%20protein%20folding%20via%20denoising%20diffusion" target=_blank rel=noopener class=share-btn-linkedin aria-label=linkedin-in>
+<a href="https://www.linkedin.com/shareArticle?url=https://haipinglu.github.io/project/inverse-protein-folding/&title=Inverse%20protein%20folding%20with%20MapDiff" target=_blank rel=noopener class=share-btn-linkedin aria-label=linkedin-in>
 <i class="fab fa-linkedin-in"></i>
 </a>
 </li>
 <li>
-<a href="whatsapp://send?text=Inverse%20protein%20folding%20via%20denoising%20diffusion%20https://haipinglu.github.io/project/inverse-protein-folding/" target=_blank rel=noopener class=share-btn-whatsapp aria-label=whatsapp>
+<a href="whatsapp://send?text=Inverse%20protein%20folding%20with%20MapDiff%20https://haipinglu.github.io/project/inverse-protein-folding/" target=_blank rel=noopener class=share-btn-whatsapp aria-label=whatsapp>
 <i class="fab fa-whatsapp"></i>
 </a>
 </li>
 <li>
-<a href="https://service.weibo.com/share/share.php?url=https://haipinglu.github.io/project/inverse-protein-folding/&title=Inverse%20protein%20folding%20via%20denoising%20diffusion" target=_blank rel=noopener class=share-btn-weibo aria-label=weibo>
+<a href="https://service.weibo.com/share/share.php?url=https://haipinglu.github.io/project/inverse-protein-folding/&title=Inverse%20protein%20folding%20with%20MapDiff" target=_blank rel=noopener class=share-btn-weibo aria-label=weibo>
 <i class="fab fa-weibo"></i>
 </a>
 </li>
@@ -194,7 +200,7 @@ Code
 <a href=/authors/peizhen-bai/><img class="avatar mr-3 avatar-circle" src=/authors/peizhen-bai/avatar_hue5160dd751d3cb9e2360567f4f150639_28219_270x270_fill_q75_lanczos_center.jpg alt="Peizhen Bai"></a>
 <div class=media-body>
 <h5 class=card-title><a href=/authors/peizhen-bai/>Peizhen Bai</a></h5>
-<h6 class=card-subtitle>PhD Student (now a Senior Machine Learning Scientist at AstraZeneca)</h6>
+<h6 class=card-subtitle>PhD Student (now an Associate Principal AI Scientist at AstraZeneca)</h6>
 <ul class=network-icon aria-hidden=true>
 </ul>
 </div>
@@ -212,7 +218,7 @@ Code
 <a href=/authors/xianyuan-liu/><img class="avatar mr-3 avatar-circle" src=/authors/xianyuan-liu/avatar_hu063c4bcb81e07f230b57e15403438ab9_6753793_270x270_fill_q75_lanczos_center.jpg alt="Xianyuan Liu"></a>
 <div class=media-body>
 <h5 class=card-title><a href=/authors/xianyuan-liu/>Xianyuan Liu</a></h5>
-<h6 class=card-subtitle>Assistant Head of AI Research Engineering & Senior AI Research Engineer</h6>
+<h6 class=card-subtitle>Academic Fellow in Multimodal AI & Assistant Head of AI Research Engineering</h6>
 <ul class=network-icon aria-hidden=true>
 </ul>
 </div>
@@ -222,7 +228,7 @@ Code
 <div class=media-body>
 <h5 class=card-title><a href=https://haipinglu.github.io/>Haiping Lu</a></h5>
 <h6 class=card-subtitle>Director of the UK Open Multimodal AI Network, Professor of Machine Learning, and Head of AI Research Engineering</h6>
-<p class=card-text>I am a Professor of Machine Learning. I develop translational multimodal AI technologies for advancing healthcare and scientific discovery.</p>
+<p class=card-text>I work on deployment-centric multimodal AI for cancer research, protein engineering and materials discovery.</p>
 <ul class=network-icon aria-hidden=true>
 <li>
 <a href=mailto:h.lu@sheffield.ac.uk>
@@ -260,11 +266,11 @@ Code
 <div class="article-widget content-widget-hr">
 <h3>Related</h3>
 <ul>
-<li><a href=/project/molecular-property-prediction/>Molecular property prediction via line graph transformer</a></li>
-<li><a href=/project/drug-target-interaction-prediction/>Drug–target interaction prediction via bilinear attention network</a></li>
-<li><a href=/project/pykale/>PyKale: open-source multimodal learning software library</a></li>
-<li><a href=/project/multimodal-vae-low-cost-cardiac/>Multimodal VAE for low-cost cardiac assessment</a></li>
-<li><a href=/project/brain-fmri-multisite/>Multisite brain fMRI classification</a></li>
+<li><a href=/project/materials-discovery/>Generative and multimodal AI for materials discovery</a></li>
+<li><a href=/project/omaib/>Deployment-centric multimodal AI and OMAIB</a></li>
+<li><a href=/project/drug-target-interaction-prediction/>Drug–target interaction prediction with DrugBAN</a></li>
+<li><a href=/project/pykale/>PyKale for multimodal machine learning</a></li>
+<li><a href=/project/molecular-property-prediction/>Molecular property prediction with Galformer</a></li>
 </ul>
 </div>
 <div class="project-related-pages content-widget-hr">

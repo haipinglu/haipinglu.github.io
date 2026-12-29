@@ -8,7 +8,7 @@
 <link rel=preload as=style href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto+Mono&family=Roboto:wght@400;700&display=swap">
 <link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto+Mono&family=Roboto:wght@400;700&display=swap" media=print onload="this.media='all'">
 <meta name=author content="Haiping Lu">
-<meta name=description content="Advance drug discovery with interpretable bilinear attention network and domain adaptation">
+<meta name=description content="Can models predict interactions for unfamiliar drugs and protein targets?">
 <link rel=alternate hreflang=en-us href=https://haipinglu.github.io/project/drug-target-interaction-prediction/>
 <meta name=theme-color content="#1565c0">
 <link rel=stylesheet href=/css/vendor-bundle.min.f1ecf783c14edc00c9320c205831ad8e.css media=print onload="this.media='all'">
@@ -27,13 +27,13 @@
 <meta property="twitter:creator" content="@haipinglu">
 <meta property="og:site_name" content="Haiping Lu">
 <meta property="og:url" content="https://haipinglu.github.io/project/drug-target-interaction-prediction/">
-<meta property="og:title" content="Drug–target interaction prediction via bilinear attention network | Haiping Lu">
-<meta property="og:description" content="Advance drug discovery with interpretable bilinear attention network and domain adaptation"><meta property="og:image" content="https://haipinglu.github.io/project/drug-target-interaction-prediction/featured.png">
+<meta property="og:title" content="Drug–target interaction prediction with DrugBAN | Haiping Lu">
+<meta property="og:description" content="Can models predict interactions for unfamiliar drugs and protein targets?"><meta property="og:image" content="https://haipinglu.github.io/project/drug-target-interaction-prediction/featured.png">
 <meta property="twitter:image" content="https://haipinglu.github.io/project/drug-target-interaction-prediction/featured.png"><meta property="og:locale" content="en-us">
 <meta property="article:published_time" content="2023-02-01T00:00:00+00:00">
 <meta property="article:modified_time" content="2023-02-01T00:00:00+00:00">
-<script type=application/ld+json>{"@context":"https://schema.org","@type":"Article","mainEntityOfPage":{"@type":"WebPage","@id":"https://haipinglu.github.io/project/drug-target-interaction-prediction/"},"headline":"Drug–target interaction prediction via bilinear attention network","image":["https://haipinglu.github.io/project/drug-target-interaction-prediction/featured.png"],"datePublished":"2023-02-01T00:00:00Z","dateModified":"2023-02-01T00:00:00Z","author":{"@type":"Person","name":"Peizhen Bai"},"publisher":{"@type":"Organization","name":"University of Sheffield","logo":{"@type":"ImageObject","url":"https://haipinglu.github.io/media/icon_huc5fd9f1b4f03f2d64add7afcb374c1e6_29577_192x192_fill_lanczos_center_3.png"}},"description":"Advance drug discovery with interpretable bilinear attention network and domain adaptation"}</script>
-<title>Drug–target interaction prediction via bilinear attention network | Haiping Lu</title>
+<script type=application/ld+json>{"@context":"https://schema.org","@type":"Article","mainEntityOfPage":{"@type":"WebPage","@id":"https://haipinglu.github.io/project/drug-target-interaction-prediction/"},"headline":"Drug–target interaction prediction with DrugBAN","image":["https://haipinglu.github.io/project/drug-target-interaction-prediction/featured.png"],"datePublished":"2023-02-01T00:00:00Z","dateModified":"2023-02-01T00:00:00Z","author":{"@type":"Person","name":"Peizhen Bai"},"publisher":{"@type":"Organization","name":"University of Sheffield","logo":{"@type":"ImageObject","url":"https://haipinglu.github.io/media/icon_huc5fd9f1b4f03f2d64add7afcb374c1e6_29577_192x192_fill_lanczos_center_3.png"}},"description":"Can models predict interactions for unfamiliar drugs and protein targets?"}</script>
+<title>Drug–target interaction prediction with DrugBAN | Haiping Lu</title>
 </head>
 <body id=top data-spy=scroll data-offset=70 data-target=#TableOfContents class=page-wrapper data-wc-page-id=a789709d601923448defc5474f992a5f>
 <script src=/js/wowchemy-init.min.2da3b1fa37e894630bf6de39b1b694b3.js></script>
@@ -76,10 +76,10 @@
 <a class=nav-link href=/#about><span>Home</span></a>
 </li>
 <li class=nav-item>
-<a class=nav-link href=/#talks><span>Talks</span></a>
+<a class=nav-link href=/#projects><span>Research & Publications</span></a>
 </li>
 <li class=nav-item>
-<a class=nav-link href=/#projects><span>Research & Publications</span></a>
+<a class=nav-link href=/#talks><span>Talks</span></a>
 </li>
 <li class=nav-item>
 <a class=nav-link href=/#people><span>Team</span></a>
@@ -116,7 +116,7 @@
 <div class=page-body>
 <article class="article article-project">
 <div class="article-container pt-3">
-<h1>Drug–target interaction prediction via bilinear attention network</h1>
+<h1>Drug–target interaction prediction with DrugBAN</h1>
 <div class=article-metadata>
 <div>
 <span>
@@ -136,9 +136,8 @@ PDF
 <a class="btn btn-outline-primary btn-page-header" href=https://github.com/peizhenbai/DrugBAN target=_blank rel=noopener>
 Code
 </a>
-<a class="btn btn-outline-primary btn-page-header" href="https://www.youtube.com/embed/ieiN7-vFPDE?start=1992&end=2350" target=_blank rel=noopener>
-Video
-</a>
+<a class="btn btn-outline-primary btn-page-header" href=https://doi.org/10.1038/s42256-024-00822-w target=_blank rel=noopener>
+Reuse study</a>
 </div>
 </div>
 <div class="article-header article-container featured-image-wrapper mt-4 mb-4" style=max-width:720px;max-height:271px>
@@ -148,7 +147,11 @@ Video
 </div>
 <div class=article-container>
 <div class=article-style>
-<p>Predicting drug–target interaction is key for drug discovery. Recent deep learning-based methods show promising performance, but two challenges remain: how to explicitly model and learn local interactions between drugs and targets for better prediction and interpretation and how to optimize generalization performance of predictions on novel drug–target pairs. Here, we present <strong>DrugBAN</strong>, a deep <strong>B</strong>ilinear <strong>A</strong>ttention <strong>N</strong>etwork (<strong>BAN</strong>) framework with domain adaptation to explicitly learn pairwise local interactions between drugs and targets, and adapt in response to out-of-distribution data. DrugBAN works on drug molecular graphs and target protein sequences to perform prediction, with conditional domain adversarial learning to align learned interaction representations across different distributions for better generalization on novel drug–target pairs. Experiments on three benchmark datasets under both in-domain and cross-domain settings show that DrugBAN achieves the best overall performance against five state-of-the-art baseline models. Moreover, visualizing the learned bilinear attention map provides interpretable insights from prediction results.</p>
+<p>A model may predict interactions accurately for familiar drugs and proteins. How well does it perform when the molecules differ from those it saw during training?</p>
+<p><strong>DrugBAN</strong> represents a drug as a molecular graph and a protein as an amino acid sequence. It learns which parts of the two may interact and uses domain adaptation to improve predictions for unfamiliar pairs. In our <a href=https://doi.org/10.1038/s42256-022-00605-1 target=_blank rel=noopener><em>Nature Machine Intelligence</em> paper</a>, we compared DrugBAN with five other methods on three benchmark datasets.</p>
+<h3 id=independent-evaluation>Independent evaluation</h3>
+<p>In a 2024 <a href=https://doi.org/10.1038/s42256-024-00822-w target=_blank rel=noopener><em>Nature Machine Intelligence</em> reusability report</a>, Xu and colleagues tested DrugBAN under different data splits and extended the approach to cell line–drug responses and mutation–drug associations. They also shared their <a href=https://github.com/vshy-dream/DrugBAN-reusability target=_blank rel=noopener>evaluation code and data</a>.</p>
+<p><a href="https://www.youtube.com/embed/ieiN7-vFPDE?start=1992&end=2350" target=_blank rel=noopener>Watch the DrugBAN presentation</a> or explore our work on <a href=/project/inverse-protein-folding/>protein design with MapDiff</a>.</p>
 </div>
 <div class=article-tags>
 <a class="badge badge-light" href=/tag/multimodal-ai/>Multimodal AI</a>
@@ -159,32 +162,32 @@ Video
 <div class=share-box>
 <ul class=share>
 <li>
-<a href="https://twitter.com/intent/tweet?url=https://haipinglu.github.io/project/drug-target-interaction-prediction/&text=Drug%e2%80%93target%20interaction%20prediction%20via%20bilinear%20attention%20network" target=_blank rel=noopener class=share-btn-twitter aria-label=twitter>
+<a href="https://twitter.com/intent/tweet?url=https://haipinglu.github.io/project/drug-target-interaction-prediction/&text=Drug%e2%80%93target%20interaction%20prediction%20with%20DrugBAN" target=_blank rel=noopener class=share-btn-twitter aria-label=twitter>
 <i class="fab fa-twitter"></i>
 </a>
 </li>
 <li>
-<a href="https://www.facebook.com/sharer.php?u=https://haipinglu.github.io/project/drug-target-interaction-prediction/&t=Drug%e2%80%93target%20interaction%20prediction%20via%20bilinear%20attention%20network" target=_blank rel=noopener class=share-btn-facebook aria-label=facebook>
+<a href="https://www.facebook.com/sharer.php?u=https://haipinglu.github.io/project/drug-target-interaction-prediction/&t=Drug%e2%80%93target%20interaction%20prediction%20with%20DrugBAN" target=_blank rel=noopener class=share-btn-facebook aria-label=facebook>
 <i class="fab fa-facebook"></i>
 </a>
 </li>
 <li>
-<a href="mailto:?subject=Drug%e2%80%93target%20interaction%20prediction%20via%20bilinear%20attention%20network&body=https://haipinglu.github.io/project/drug-target-interaction-prediction/" target=_blank rel=noopener class=share-btn-email aria-label=envelope>
+<a href="mailto:?subject=Drug%e2%80%93target%20interaction%20prediction%20with%20DrugBAN&body=https://haipinglu.github.io/project/drug-target-interaction-prediction/" target=_blank rel=noopener class=share-btn-email aria-label=envelope>
 <i class="fas fa-envelope"></i>
 </a>
 </li>
 <li>
-<a href="https://www.linkedin.com/shareArticle?url=https://haipinglu.github.io/project/drug-target-interaction-prediction/&title=Drug%e2%80%93target%20interaction%20prediction%20via%20bilinear%20attention%20network" target=_blank rel=noopener class=share-btn-linkedin aria-label=linkedin-in>
+<a href="https://www.linkedin.com/shareArticle?url=https://haipinglu.github.io/project/drug-target-interaction-prediction/&title=Drug%e2%80%93target%20interaction%20prediction%20with%20DrugBAN" target=_blank rel=noopener class=share-btn-linkedin aria-label=linkedin-in>
 <i class="fab fa-linkedin-in"></i>
 </a>
 </li>
 <li>
-<a href="whatsapp://send?text=Drug%e2%80%93target%20interaction%20prediction%20via%20bilinear%20attention%20network%20https://haipinglu.github.io/project/drug-target-interaction-prediction/" target=_blank rel=noopener class=share-btn-whatsapp aria-label=whatsapp>
+<a href="whatsapp://send?text=Drug%e2%80%93target%20interaction%20prediction%20with%20DrugBAN%20https://haipinglu.github.io/project/drug-target-interaction-prediction/" target=_blank rel=noopener class=share-btn-whatsapp aria-label=whatsapp>
 <i class="fab fa-whatsapp"></i>
 </a>
 </li>
 <li>
-<a href="https://service.weibo.com/share/share.php?url=https://haipinglu.github.io/project/drug-target-interaction-prediction/&title=Drug%e2%80%93target%20interaction%20prediction%20via%20bilinear%20attention%20network" target=_blank rel=noopener class=share-btn-weibo aria-label=weibo>
+<a href="https://service.weibo.com/share/share.php?url=https://haipinglu.github.io/project/drug-target-interaction-prediction/&title=Drug%e2%80%93target%20interaction%20prediction%20with%20DrugBAN" target=_blank rel=noopener class=share-btn-weibo aria-label=weibo>
 <i class="fab fa-weibo"></i>
 </a>
 </li>
@@ -194,7 +197,7 @@ Video
 <a href=/authors/peizhen-bai/><img class="avatar mr-3 avatar-circle" src=/authors/peizhen-bai/avatar_hue5160dd751d3cb9e2360567f4f150639_28219_270x270_fill_q75_lanczos_center.jpg alt="Peizhen Bai"></a>
 <div class=media-body>
 <h5 class=card-title><a href=/authors/peizhen-bai/>Peizhen Bai</a></h5>
-<h6 class=card-subtitle>PhD Student (now a Senior Machine Learning Scientist at AstraZeneca)</h6>
+<h6 class=card-subtitle>PhD Student (now an Associate Principal AI Scientist at AstraZeneca)</h6>
 <ul class=network-icon aria-hidden=true>
 </ul>
 </div>
@@ -213,7 +216,7 @@ Video
 <div class=media-body>
 <h5 class=card-title><a href=https://haipinglu.github.io/>Haiping Lu</a></h5>
 <h6 class=card-subtitle>Director of the UK Open Multimodal AI Network, Professor of Machine Learning, and Head of AI Research Engineering</h6>
-<p class=card-text>I am a Professor of Machine Learning. I develop translational multimodal AI technologies for advancing healthcare and scientific discovery.</p>
+<p class=card-text>I work on deployment-centric multimodal AI for cancer research, protein engineering and materials discovery.</p>
 <ul class=network-icon aria-hidden=true>
 <li>
 <a href=mailto:h.lu@sheffield.ac.uk>
@@ -251,11 +254,11 @@ Video
 <div class="article-widget content-widget-hr">
 <h3>Related</h3>
 <ul>
-<li><a href=/project/pykale/>PyKale: open-source multimodal learning software library</a></li>
-<li><a href=/project/multimodal-vae-low-cost-cardiac/>Multimodal VAE for low-cost cardiac assessment</a></li>
-<li><a href=/project/molecular-property-prediction/>Molecular property prediction via line graph transformer</a></li>
-<li><a href=/project/brain-fmri-multisite/>Multisite brain fMRI classification</a></li>
-<li><a href=/project/inverse-protein-folding/>Inverse protein folding via denoising diffusion</a></li>
+<li><a href=/project/omaib/>Deployment-centric multimodal AI and OMAIB</a></li>
+<li><a href=/project/pykale/>PyKale for multimodal machine learning</a></li>
+<li><a href=/project/materials-discovery/>Generative and multimodal AI for materials discovery</a></li>
+<li><a href=/project/multimodal-cancer/>Multimodal AI for cancer detection and prognosis</a></li>
+<li><a href=/project/molecular-property-prediction/>Molecular property prediction with Galformer</a></li>
 </ul>
 </div>
 <div class="project-related-pages content-widget-hr">
